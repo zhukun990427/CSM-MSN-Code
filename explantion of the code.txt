@@ -1,0 +1,2 @@
+getMSNtValue_tiv£ºthe code for calculating the cortical structural MSN of participants
+PLSanalysis£ºthe code for performing partial least squares regression analysis by integrating gene expression profiles with the MSN.
